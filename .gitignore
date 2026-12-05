@@ -1,0 +1,20 @@
+﻿# Local QA evidence and duplicate generated artifacts
+/qa/
+/output/
+
+# Local preview, testing and browser files
+/.browser-qa/
+/.preview*
+/.qa-*
+*.log
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
